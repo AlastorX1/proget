@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Boutique multi-vendeur - Démo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Boutique Demo</h1>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="vendors.html">Vendeurs</a>
+      <a href="#" id="cart-link">Panier (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h2>Produits en vedette</h2>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="how">
+      <h3>Comment ça marche</h3>
+      <ol>
+        <li>Parcourez les vendeurs et produits</li>
+        <li>Ajoutez au panier</li>
+        <li>Checkout : commande téléchargée en JSON (placeholder)</li>
+      </ol>
+    </section>
+  </main>
+
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-cart" class="close">✕</button>
+      <h3>Votre panier</h3>
+      <div id="cart-items"></div>
+      <div class="cart-summary">
+        <strong>Total: €<span id="cart-total">0.00</span></strong>
+      </div>
+      <div class="cart-actions">
+        <input id="buyer-name" placeholder="Votre nom" />
+        <input id="buyer-email" placeholder="Email" />
+        <button id="checkout">Checkout (download JSON)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="shop.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>
